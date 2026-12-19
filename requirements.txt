@@ -2,3 +2,4 @@ fastapi
 uvicorn
 pyjwt
 pwdlib[argon2]
+python-dotenv
